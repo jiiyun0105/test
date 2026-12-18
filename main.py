@@ -1,4 +1,3 @@
-pip install streamlit pandas streamlit-calendar
 
 import streamlit as st
 import pandas as pd
